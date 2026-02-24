@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Todo App</title>
+    <link rel="stylesheet" href="one.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header>
+        <h1>My Todo List</h1>
+        <p>Stay organized & productive</p>
+    </header>
+
+    <!-- Input Section -->
+    <div class="input-section">
+        <input type="text" id="taskInput" placeholder="Enter your task here...">
+        <button id="addBtn">Add</button>
+    </div>
+
+    <!-- Task Statistics -->
+    <div class="stats">
+        <p>Total: <span id="totalTasks">0</span></p>
+        <p>Completed: <span id="completedTasks">0</span></p>
+        <p>Pending: <span id="pendingTasks">0</span></p>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+        <button id="allBtn">All</button>
+        <button id="completedBtn">Completed</button>
+        <button id="pendingBtn">Pending</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+
+    <!-- Clear All Button -->
+    <div class="clear-section">
+        <button id="clearAllBtn">Clear All</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Todo App | Built by Himanshu</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
